@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Global Keyframes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes neonPulse {
+    0% { text-shadow: 0 0 5px #ccff00; }
+    50% { text-shadow: 0 0 20px #ccff00, 0 0 10px #ccff00; }
+    100% { text-shadow: 0 0 5px #ccff00; }
+}
+
+/* Class to trigger the animation */
+.reveal {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+body {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+.neon-text {
+    color: #ccff00;
+}
+

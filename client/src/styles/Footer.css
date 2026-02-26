@@ -1,0 +1,205 @@
+
+
+.footer {
+  background: #0a0a0a; /* Deep Matte Black - Professional look */
+  padding: 80px 8% 30px;
+  color: #fff;
+  border-top: 1px solid #1a1a1a;
+  font-family: 'Inter', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+/* Brand Section */
+.footer-brand {
+  flex: 2;
+  min-width: 250px;
+}
+
+.footer-logo {
+  font-size: 1.8rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+
+.footer-logo span {
+  color: #ccff00; /* Neon Accent */
+}
+
+.footer-brand p {
+  color: #888;
+  line-height: 1.6;
+  max-width: 320px;
+  font-size: 0.95rem;
+}
+
+/* Social Icons Styling */
+.footer-socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  border: 1px solid #333;
+}
+
+.social-icon:hover {
+  background: #ccff00;
+  color: #000;
+  transform: translateY(-5px);
+  border-color: #ccff00;
+  box-shadow: 0 5px 15px rgba(204, 255, 0, 0.2);
+}
+
+/* Links & Contact Sections */
+.footer-links, .footer-contact, .footer-newsletter {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-container h4 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+  letter-spacing: 1.5px;
+  color: #fff;
+  font-weight: 700;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: #888;
+  transition: 0.3s;
+  font-size: 0.95rem;
+}
+
+.footer-links ul li a:hover {
+  color: #ccff00;
+  padding-left: 5px; /* Subtle interaction */
+}
+
+.footer-contact p {
+  color: #888;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+}
+
+.footer-contact p i {
+  color: #ccff00;
+  margin-right: 12px;
+  width: 20px;
+  font-size: 1rem;
+}
+
+/* Newsletter Box */
+.newsletter-box {
+  display: flex;
+  border-bottom: 1px solid #333;
+  padding-bottom: 8px;
+  transition: 0.3s;
+}
+
+.newsletter-box:focus-within {
+  border-color: #ccff00;
+}
+
+.newsletter-box input {
+  background: transparent;
+  border: none;
+  color: #fff;
+  padding: 10px 0;
+  width: 100%;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.newsletter-box button {
+  background: transparent;
+  border: none;
+  color: #ccff00;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0 10px;
+  transition: 0.3s;
+}
+
+.newsletter-box button:hover {
+  transform: scale(1.2);
+}
+
+/* Copyright Bottom Area */
+.footer-bottom {
+  text-align: center;
+  padding-top: 30px;
+  border-top: 1px solid #1a1a1a;
+}
+
+.footer-bottom p {
+  color: #444;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* --- Responsive Layout --- */
+@media screen and (max-width: 992px) {
+  .footer-container {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .footer {
+    padding: 60px 5% 30px;
+    text-align: center;
+  }
+  
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-brand p, .footer-contact p {
+    margin: 0 auto 15px;
+    justify-content: center;
+  }
+
+  .footer-socials {
+    justify-content: center;
+  }
+
+  .newsletter-box {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
