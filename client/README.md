@@ -1,5 +1,5 @@
-🏋️‍♂️ Iron Neon Gym - Premium Fitness Website
-A modern, high-performance, and fully responsive gym website built with React.js. Designed for elite fitness centers that focus on transformation and professional training.
+🏋️‍♂️ Beast Fitness Unisex Gym - Premium Fitness Website
+A modern, high-performance, and fully responsive gym website built with React.js. Designed for unisex fitness centers focused on transformation, wellness, and professional training.
 
 ✨ Key Features
 ⚡ Modern Hero Section: Bold typography with a minimalist dark aesthetic.

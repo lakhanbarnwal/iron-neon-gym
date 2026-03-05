@@ -5,7 +5,7 @@ const Services = () => {
   const servicesData = [
     {
       title: "Core Fitness",
-      description: "One-on-one personal training, HIIT, and heavy lifting zones designed for machines.",
+      description: "One-on-one personal training, HIIT, and strength zones designed for all fitness levels.",
       items: ["Personal Training", "Group Classes", "Weight Zone", "Functional Training"]
     },
     {
@@ -15,8 +15,8 @@ const Services = () => {
     },
     {
       title: "Special Programs",
-      description: "Dedicated tracks for transformation, women special batches, and teen fitness.",
-      items: ["Weight Loss Pro", "Muscle Building", "Senior Fitness", "Women Special"]
+      description: "Dedicated tracks for transformation, women-focused classes, and teen fitness.",
+      items: ["Weight Loss Pro", "Muscle Building", "Senior Fitness", "Women Focused"]
     },
     {
       title: "Digital & Recovery",

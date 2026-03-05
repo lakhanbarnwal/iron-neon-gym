@@ -31,7 +31,7 @@ const Navbar = () => {
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="navbar-container">
         <div className="logo">
-          IRON<span>NEON</span>
+          BEAST<span>FITNESS</span>
         </div>
 
         {/* Desktop Menu */}

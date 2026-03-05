@@ -8,10 +8,10 @@ const Footer = () => {
         
         {/* Brand Section */}
         <div className="footer-brand">
-          <h2 className="footer-logo">IRON<span>NEON</span></h2>
+          <h2 className="footer-logo">BEAST<span>FITNESS</span></h2>
           <p>
-            Premium fitness destination for those who take their transformation 
-            seriously. No excuses, just results.
+            Beast Fitness Unisex Gym is your premium fitness destination for 
+            transformation, wellness, and long-term results.
           </p>
           <div className="footer-socials">
     
@@ -38,7 +38,7 @@ const Footer = () => {
           <h4>Contact</h4>
           <p><i className="fa-solid fa-location-dot"></i> 123 Fitness </p>
           <p><i className="fa-solid fa-phone"></i> +91 9525410467</p>
-          <p><i className="fa-solid fa-envelope"></i> contact@ironneon.com</p>
+          <p><i className="fa-solid fa-envelope"></i> contact@beastfitnessgym.com</p>
         </div>
 
         {/* Newsletter */}
@@ -53,7 +53,7 @@ const Footer = () => {
       </div>
 
       <div className="footer-bottom">
-        <p>&copy; 2026 IRON NEON GYM. ALL RIGHTS RESERVED.</p>
+        <p>&copy; 2026 BEAST FITNESS UNISEX GYM. ALL RIGHTS RESERVED.</p>
       </div>
     </footer>
   );

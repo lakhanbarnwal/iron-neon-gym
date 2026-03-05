@@ -18,8 +18,8 @@ const Hero = () => {
                 </h2>
                 
                 <p className="hero-description">
-                    We don't do "fitness." We build machines. Enter the neon underground 
-                    where sweat is currency and limits are just illusions.
+                    Welcome to Beast Fitness Unisex Gym, where every body and every goal 
+                    matters. Train stronger, move better, and push past your limits together.
                 </p>
                 
                 <div className="button-wrapper">
