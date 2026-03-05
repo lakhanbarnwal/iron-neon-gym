@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beast Fitness Unisex Gym</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="App">
+      <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+          <div class="logo">BEAST<span>FITNESS</span></div>
+
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#membership">Membership</a></li>
+          </ul>
+
+          <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+
+          <div class="mobile-menu" id="mobileMenu">
+            <ul class="mobile-nav-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#membership">Membership</a></li>
+            </ul>
+          </div>
+
+          <div class="overlay" id="overlay" style="display: none"></div>
+        </div>
+      </nav>
+
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <div class="brand-tag">★ <span class="neon-text">EST. 2026</span></div>
+
+          <h1 class="hero-title">
+            FORGE YOUR <br />
+            <span class="outline-text">LEGACY</span>
+          </h1>
+
+          <h2 class="creative-subline">
+            STOP DEBATING. <br class="mobile-break" />
+            <span class="glitch-text">START DOMINATING.</span>
+          </h2>
+
+          <p class="hero-description">
+            Welcome to Beast Fitness Unisex Gym, where every body and every goal
+            matters. Train stronger, move better, and push past your limits together.
+          </p>
+
+          <div class="button-wrapper">
+            <button class="btn-creative-join">
+              <span>GET STARTED — IT'S FREE</span>
+              <div class="btn-blob"></div>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="services-container">
+          <h2 class="services-title">OUR <span>SERVICES</span></h2>
+
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="card-top">
+                <h3>Core Fitness</h3>
+                <p>One-on-one personal training, HIIT, and strength zones designed for all fitness levels.</p>
+              </div>
+              <ul class="service-list">
+                <li><span>✓</span> Personal Training</li>
+                <li><span>✓</span> Group Classes</li>
+                <li><span>✓</span> Weight Zone</li>
+                <li><span>✓</span> Functional Training</li>
+              </ul>
+              <button class="card-btn">Explore More</button>
+            </div>
+
+            <div class="service-card">
+              <div class="card-top">
+                <h3>Diet & Wellness</h3>
+                <p>Fuel your body with custom meal plans and deep body composition analysis.</p>
+              </div>
+              <ul class="service-list">
+                <li><span>✓</span> Nutrition Planning</li>
+                <li><span>✓</span> BMI Tracking</li>
+                <li><span>✓</span> Physiotherapy</li>
+                <li><span>✓</span> Fitness Assessment</li>
+              </ul>
+              <button class="card-btn">Explore More</button>
+            </div>
+
+            <div class="service-card">
+              <div class="card-top">
+                <h3>Special Programs</h3>
+                <p>Dedicated tracks for transformation, women-focused classes, and teen fitness.</p>
+              </div>
+              <ul class="service-list">
+                <li><span>✓</span> Weight Loss Pro</li>
+                <li><span>✓</span> Muscle Building</li>
+                <li><span>✓</span> Senior Fitness</li>
+                <li><span>✓</span> Women Focused</li>
+              </ul>
+              <button class="card-btn">Explore More</button>
+            </div>
+
+            <div class="service-card">
+              <div class="card-top">
+                <h3>Digital & Recovery</h3>
+                <p>24/7 access to online coaching, virtual sessions, and dedicated recovery zones.</p>
+              </div>
+              <ul class="service-list">
+                <li><span>✓</span> Yoga & Meditation</li>
+                <li><span>✓</span> Online Coaching</li>
+                <li><span>✓</span> Virtual Training</li>
+                <li><span>✓</span> Recovery Zone</li>
+              </ul>
+              <button class="card-btn">Explore More</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bmi-section" id="bmi">
+        <div class="bmi-container">
+          <div class="bmi-text">
+            <h2>CALCULATE YOUR <span>BMI</span></h2>
+            <p>
+              Your Body Mass Index (BMI) is a quick way to know if your weight is in
+              the healthy range. Enter your details and get instant results.
+            </p>
+
+            <div class="bmi-result-box" id="bmiResultBox" style="display: none">
+              <h3>Your BMI: <span id="bmiValue"></span></h3>
+              <p class="bmi-message" id="bmiMessage"></p>
+            </div>
+          </div>
+
+          <div class="bmi-form-wrapper">
+            <form id="bmiForm" class="bmi-form">
+              <div class="input-group">
+                <label>Weight (kg)</label>
+                <input type="number" id="weight" placeholder="e.g. 70" required />
+              </div>
+              <div class="input-group">
+                <label>Height (cm)</label>
+                <input type="number" id="height" placeholder="e.g. 175" required />
+              </div>
+              <button type="submit" class="bmi-btn">Calculate Now</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="trainers" id="trainers">
+        <div class="trainers-container">
+          <h2 class="trainers-title">EXPERT <span>TRAINERS</span></h2>
+          <div class="trainers-grid">
+            <div class="trainer-card">
+              <div class="trainer-img-container">
+                <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=600" alt="Alex Reed" />
+                <div class="trainer-info-overlay">
+                  <h3>Alex Reed</h3>
+                  <p>Strength Coach</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="trainer-card">
+              <div class="trainer-img-container">
+                <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=600" alt="Sarah Jenkins" />
+                <div class="trainer-info-overlay">
+                  <h3>Sarah Jenkins</h3>
+                  <p>Cardio Specialist</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="trainer-card">
+              <div class="trainer-img-container">
+                <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=600" alt="Marcus Thorne" />
+                <div class="trainer-info-overlay">
+                  <h3>Marcus Thorne</h3>
+                  <p>Dietitian & MMA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="membership" id="membership">
+        <div class="membership-container">
+          <h2 class="section-title">CHOOSE YOUR <span>PLAN</span></h2>
+          <p class="section-subtitle">Flexible plans designed to fit your goals and lifestyle.</p>
+
+          <div class="plans-grid">
+            <div class="plan-card">
+              <h3 class="plan-name">Starter</h3>
+              <div class="plan-price">
+                <span class="currency">₹</span>
+                <span class="amount">1,999</span>
+                <span class="duration">/Month</span>
+              </div>
+              <ul class="plan-features">
+                <li><span class="check">✓</span> Gym Access (Off-peak)</li>
+                <li><span class="check">✓</span> Free Trainer Assist</li>
+                <li><span class="check">✓</span> Basic Locker Room</li>
+                <li><span class="check">✓</span> 1 Free Trial Session</li>
+              </ul>
+              <button class="plan-btn">Join Starter</button>
+            </div>
+
+            <div class="plan-card recommended">
+              <div class="badge">MOST POPULAR</div>
+              <h3 class="plan-name">Pro</h3>
+              <div class="plan-price">
+                <span class="currency">₹</span>
+                <span class="amount">4,999</span>
+                <span class="duration">/3 Months</span>
+              </div>
+              <ul class="plan-features">
+                <li><span class="check">✓</span> 24/7 Gym Access</li>
+                <li><span class="check">✓</span> Personalized Diet Plan</li>
+                <li><span class="check">✓</span> Zumba & Yoga Classes</li>
+                <li><span class="check">✓</span> Monthly Progress Report</li>
+              </ul>
+              <button class="plan-btn">Join Pro</button>
+            </div>
+
+            <div class="plan-card">
+              <h3 class="plan-name">Elite</h3>
+              <div class="plan-price">
+                <span class="currency">₹</span>
+                <span class="amount">14,999</span>
+                <span class="duration">/Year</span>
+              </div>
+              <ul class="plan-features">
+                <li><span class="check">✓</span> Personal Trainer (4 sessions/mo)</li>
+                <li><span class="check">✓</span> Full Body Analysis</li>
+                <li><span class="check">✓</span> Online Coaching Access</li>
+                <li><span class="check">✓</span> Priority Support & Spa</li>
+              </ul>
+              <button class="plan-btn">Join Elite</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-brand">
+            <h2 class="footer-logo">BEAST<span>FITNESS</span></h2>
+            <p>
+              Beast Fitness Unisex Gym is your premium fitness destination for
+              transformation, wellness, and long-term results.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#membership">Plans</a></li>
+              <li><a href="#trainers">Trainers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Contact</h4>
+            <p><i class="fa-solid fa-location-dot"></i> 123 Fitness</p>
+            <p><i class="fa-solid fa-phone"></i> +91 9525410467</p>
+            <p><i class="fa-solid fa-envelope"></i> contact@beastfitnessgym.com</p>
+          </div>
+
+          <div class="footer-newsletter">
+            <h4>Newsletter</h4>
+            <div class="newsletter-box">
+              <input type="email" placeholder="Your Email" />
+              <button><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 BEAST FITNESS UNISEX GYM. ALL RIGHTS RESERVED.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
